@@ -1,0 +1,20 @@
+{
+ "range": "Nov 13 to 27, 2026 (15 full days)",
+ "pulls": 620819,
+ "wallets": 71589,
+ "top": [
+  ["Top 10 wallets", 1.5],
+  ["Top 100 wallets", 7.1],
+  ["Top 1,000 wallets", 24.6],
+  ["Top 1% of wallets (715)", 20.7],
+  ["Top 10% of wallets (7,158)", 59.1],
+  ["Top 25% of wallets (17,897)", 79.5]
+ ],
+ "per": [
+  ["1 pull", 19865, 3.2],
+  ["2 to 5 pulls", 29773, 13.1],
+  ["6 to 25 pulls", 16793, 31.7],
+  ["26 to 100 pulls", 4532, 32.7],
+  ["101 or more pulls", 626, 19.3]
+ ]
+}
