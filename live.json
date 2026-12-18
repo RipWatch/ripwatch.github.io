@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-18 18:07",
-  "rips_last_hour": 577,
-  "rips_last_24h": 577,
-  "big_1k": 1,
+  "updated": "2026-12-18 18:17",
+  "rips_last_hour": 1113,
+  "rips_last_24h": 1113,
+  "big_1k": 3,
   "big_5k": 1,
   "hourly_rips": [
     0,
@@ -28,7 +28,7 @@
     0,
     0,
     0,
-    577
+    1113
   ],
   "hourly_usd": [
     0,
@@ -54,10 +54,10 @@
     0,
     0,
     0,
-    32621
+    56152
   ],
-  "buybacks_last_hour_usd": 32621,
-  "buybacks_last_24h_usd": 32621,
+  "buybacks_last_hour_usd": 56152,
+  "buybacks_last_24h_usd": 56152,
   "median_buyback_24h": 15.99,
   "top_24h": [
     {
@@ -66,24 +66,24 @@
       "time": "17:57"
     },
     {
+      "usd": 1135.5,
+      "card": "#93148580080070488386703929873597884486184084519281460141530493824898781505720",
+      "time": "18:08"
+    },
+    {
+      "usd": 1116.64,
+      "card": "#98398875634693479074098193152468730323955214700217916667335022964297625678551",
+      "time": "18:08"
+    },
+    {
       "usd": 975.86,
       "card": "#2950094490873190691776751621606952208166843356359675992900150663313285085587",
       "time": "18:00"
     },
     {
-      "usd": 479.68,
-      "card": "2005 Pok\u00e9mon EX Unseen Forces #29 Lugia - Reverse Foil (PSA 6 EX-MT)",
-      "time": "17:56"
-    },
-    {
-      "usd": 470.8,
-      "card": "1997 Topps Bound for Glory #BG10 Michael Jordan (PSA 7 NM)",
-      "time": "17:59"
-    },
-    {
-      "usd": 462.42,
-      "card": "2022 Pok\u00e9mon Sword & Shield Black Star Promos #261 Charizard Vmax - Full Art Sword & Shield Ultra-Premium Collection-Charizard (PSA 10 GEM MINT)",
-      "time": "17:58"
+      "usd": 942.27,
+      "card": "#31856846428591867663360833668380257171651157681937324567155031057827704915564",
+      "time": "18:08"
     }
   ]
 }
