@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-18 20:18",
-  "rips_last_hour": 3498,
-  "rips_last_24h": 7673,
+  "updated": "2026-12-18 20:28",
+  "rips_last_hour": 3405,
+  "rips_last_24h": 8237,
   "big_1k": 11,
   "big_5k": 1,
   "hourly_rips": [
@@ -26,9 +26,9 @@
     0,
     0,
     0,
-    1181,
-    2994,
-    3498
+    1629,
+    3203,
+    3405
   ],
   "hourly_usd": [
     0,
@@ -52,13 +52,13 @@
     0,
     0,
     0,
-    57987,
-    107238,
-    97666
+    76242,
+    114176,
+    93563
   ],
-  "buybacks_last_hour_usd": 97666,
-  "buybacks_last_24h_usd": 262891,
-  "median_buyback_24h": 12.69,
+  "buybacks_last_hour_usd": 93563,
+  "buybacks_last_24h_usd": 283981,
+  "median_buyback_24h": 12.8,
   "top_24h": [
     {
       "usd": 8696.88,
