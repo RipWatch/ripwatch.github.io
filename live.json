@@ -1,7 +1,7 @@
 {
-  "updated": "2027-01-01 12:59",
-  "rips_last_hour": 3985,
-  "rips_last_24h": 15161,
+  "updated": "2027-01-01 13:04",
+  "rips_last_hour": 3942,
+  "rips_last_24h": 15508,
   "big_1k": 30,
   "big_5k": 1,
   "hourly_rips": [
@@ -24,11 +24,11 @@
     0,
     0,
     0,
-    1471,
-    3066,
-    3370,
-    3269,
-    3985
+    1707,
+    3122,
+    3307,
+    3430,
+    3942
   ],
   "hourly_usd": [
     0,
@@ -50,14 +50,14 @@
     0,
     0,
     0,
-    33896,
-    57800,
-    125955,
-    77074,
-    73919
+    38697,
+    59714,
+    123161,
+    78020,
+    74559
   ],
-  "buybacks_last_hour_usd": 73919,
-  "buybacks_last_24h_usd": 368646,
+  "buybacks_last_hour_usd": 74559,
+  "buybacks_last_24h_usd": 374150,
   "median_buyback_24h": 10.49,
   "top_24h": [
     {
