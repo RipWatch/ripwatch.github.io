@@ -1,8 +1,8 @@
 {
-  "updated": "2027-01-01 13:55",
-  "rips_last_hour": 4106,
-  "rips_last_24h": 18924,
-  "big_1k": 40,
+  "updated": "2027-01-01 14:05",
+  "rips_last_hour": 4029,
+  "rips_last_24h": 19563,
+  "big_1k": 49,
   "big_5k": 1,
   "hourly_rips": [
     0,
@@ -23,12 +23,12 @@
     0,
     0,
     0,
-    1315,
-    2989,
-    3383,
-    3191,
-    3940,
-    4106
+    1732,
+    3115,
+    3306,
+    3435,
+    3946,
+    4029
   ],
   "hourly_usd": [
     0,
@@ -49,16 +49,16 @@
     0,
     0,
     0,
-    30538,
-    57163,
-    119243,
-    82137,
-    73560,
-    82316
+    38856,
+    59965,
+    123020,
+    78275,
+    74563,
+    113915
   ],
-  "buybacks_last_hour_usd": 82316,
-  "buybacks_last_24h_usd": 444957,
-  "median_buyback_24h": 10.0,
+  "buybacks_last_hour_usd": 113915,
+  "buybacks_last_24h_usd": 488595,
+  "median_buyback_24h": 10.07,
   "top_24h": [
     {
       "usd": 5497.86,
@@ -76,14 +76,14 @@
       "time": "10:19"
     },
     {
+      "usd": 3217.34,
+      "card": "#104513069884210006945773501947255170041467509984675505402080589132609733871018",
+      "time": "14:03"
+    },
+    {
       "usd": 3159.65,
       "card": "1997 Nintendo 64 / CD Promo Hungry Snorlax - Holo (CGC 10 PRISTINE)",
       "time": "10:15"
-    },
-    {
-      "usd": 2561.35,
-      "card": "2006 Pok\u00e9mon EX Crystal Guardians #68 Treecko - Reverse Foil (PSA 9 MINT)",
-      "time": "10:48"
     }
   ]
 }
