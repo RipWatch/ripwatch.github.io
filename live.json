@@ -1,9 +1,9 @@
 {
-  "updated": "2027-01-01 16:56",
-  "rips_last_hour": 4521,
-  "rips_last_24h": 33925,
-  "big_1k": 81,
-  "big_5k": 12,
+  "updated": "2027-01-01 17:06",
+  "rips_last_hour": 4480,
+  "rips_last_24h": 34682,
+  "big_1k": 83,
+  "big_5k": 13,
   "hourly_rips": [
     0,
     0,
@@ -20,15 +20,15 @@
     0,
     0,
     0,
-    1354,
-    2997,
-    3386,
-    3191,
-    3984,
-    4088,
-    5673,
-    4731,
-    4521
+    1788,
+    3131,
+    3295,
+    3442,
+    3964,
+    4025,
+    5749,
+    4808,
+    4480
   ],
   "hourly_usd": [
     0,
@@ -46,24 +46,29 @@
     0,
     0,
     0,
-    31309,
-    56989,
-    122040,
-    79540,
-    74697,
-    83394,
-    137024,
-    159380,
-    108394
+    39791,
+    61040,
+    122029,
+    78485,
+    74269,
+    116961,
+    111459,
+    163718,
+    108071
   ],
-  "buybacks_last_hour_usd": 108394,
-  "buybacks_last_24h_usd": 852766,
-  "median_buyback_24h": 10.0,
+  "buybacks_last_hour_usd": 108071,
+  "buybacks_last_24h_usd": 875822,
+  "median_buyback_24h": 10.07,
   "top_24h": [
     {
       "usd": 5497.86,
       "card": "2001 Pok\u00e9mon Neo Discovery #32 Umbreon - 1st Edition (PSA 10 GEM MINT)",
       "time": "11:07"
+    },
+    {
+      "usd": 5410.3,
+      "card": "2023 Panini Prizm #179 GG Jackson II - Gold Prizm (PSA 9 MINT)",
+      "time": "16:59"
     },
     {
       "usd": 5000.0,
@@ -79,11 +84,6 @@
       "usd": 5000.0,
       "card": "1997 UD3 MJ3 #MJ3-3 Michael Jordan (PSA 10 GEM MINT)",
       "time": "15:16"
-    },
-    {
-      "usd": 5000.0,
-      "card": "2019 Pok\u00e9mon Sun & Moon Team Up #14 Charizard - Holo Cracked Ice (PSA 10 GEM MINT)",
-      "time": "15:18"
     }
   ]
 }
