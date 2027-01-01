@@ -1,8 +1,8 @@
 {
-  "updated": "2027-01-01 10:49",
-  "rips_last_hour": 3338,
-  "rips_last_24h": 7377,
-  "big_1k": 11,
+  "updated": "2027-01-01 10:59",
+  "rips_last_hour": 3372,
+  "rips_last_24h": 7875,
+  "big_1k": 19,
   "big_5k": 0,
   "hourly_rips": [
     0,
@@ -26,9 +26,9 @@
     0,
     0,
     0,
-    1097,
-    2942,
-    3338
+    1452,
+    3051,
+    3372
   ],
   "hourly_usd": [
     0,
@@ -52,12 +52,12 @@
     0,
     0,
     0,
-    24958,
-    56793,
-    101534
+    33362,
+    57801,
+    126078
   ],
-  "buybacks_last_hour_usd": 101534,
-  "buybacks_last_24h_usd": 183284,
+  "buybacks_last_hour_usd": 126078,
+  "buybacks_last_24h_usd": 217242,
   "median_buyback_24h": 11.0,
   "top_24h": [
     {
@@ -81,9 +81,9 @@
       "time": "10:48"
     },
     {
-      "usd": 1716.96,
-      "card": "2024 Pok\u00e9mon Twm EN-Twilight Masquerade #214 Greninja EX - Holo Special Illustration Rare (PSA 10 GEM MINT)",
-      "time": "10:47"
+      "usd": 2194.95,
+      "card": "2009 Pok\u00e9mon Rumble #10 Mew (PSA 9 MINT)",
+      "time": "10:51"
     }
   ]
 }
