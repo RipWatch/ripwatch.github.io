@@ -1,8 +1,8 @@
 {
-  "updated": "2027-01-01 10:08",
-  "rips_last_hour": 3193,
-  "rips_last_24h": 5092,
-  "big_1k": 4,
+  "updated": "2027-01-01 10:18",
+  "rips_last_hour": 3268,
+  "rips_last_24h": 5670,
+  "big_1k": 7,
   "big_5k": 0,
   "hourly_rips": [
     0,
@@ -27,8 +27,8 @@
     0,
     0,
     0,
-    1899,
-    3193
+    2402,
+    3268
   ],
   "hourly_usd": [
     0,
@@ -53,13 +53,18 @@
     0,
     0,
     0,
-    41380,
-    66020
+    50745,
+    81048
   ],
-  "buybacks_last_hour_usd": 66020,
-  "buybacks_last_24h_usd": 107400,
+  "buybacks_last_hour_usd": 81048,
+  "buybacks_last_24h_usd": 131793,
   "median_buyback_24h": 11.34,
   "top_24h": [
+    {
+      "usd": 3159.65,
+      "card": "1997 Nintendo 64 / CD Promo Hungry Snorlax - Holo (CGC 10 PRISTINE)",
+      "time": "10:15"
+    },
     {
       "usd": 1522.8,
       "card": "2006 Pok\u00e9mon EX Crystal Guardians #55 Lotad (PSA 10 GEM MINT)",
@@ -76,14 +81,9 @@
       "time": "09:45"
     },
     {
-      "usd": 1008.1,
-      "card": "#61022003626528999116150661139700069347164865660499493238738593984340269359755",
-      "time": "08:29"
-    },
-    {
-      "usd": 903.11,
-      "card": "1926 $2.50 Gold PCGS MS64",
-      "time": "08:46"
+      "usd": 1131.1,
+      "card": "#91586032017856635991241662148209913337890038655938970336519510133658519092918",
+      "time": "10:15"
     }
   ]
 }
