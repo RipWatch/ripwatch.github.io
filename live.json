@@ -1,8 +1,8 @@
 {
-  "updated": "2027-01-01 10:39",
-  "rips_last_hour": 3315,
-  "rips_last_24h": 6786,
-  "big_1k": 9,
+  "updated": "2027-01-01 10:49",
+  "rips_last_hour": 3338,
+  "rips_last_24h": 7377,
+  "big_1k": 11,
   "big_5k": 0,
   "hourly_rips": [
     0,
@@ -26,9 +26,9 @@
     0,
     0,
     0,
-    651,
-    2820,
-    3315
+    1097,
+    2942,
+    3338
   ],
   "hourly_usd": [
     0,
@@ -52,13 +52,13 @@
     0,
     0,
     0,
-    11572,
-    57396,
-    97697
+    24958,
+    56793,
+    101534
   ],
-  "buybacks_last_hour_usd": 97697,
-  "buybacks_last_24h_usd": 166666,
-  "median_buyback_24h": 11.25,
+  "buybacks_last_hour_usd": 101534,
+  "buybacks_last_24h_usd": 183284,
+  "median_buyback_24h": 11.0,
   "top_24h": [
     {
       "usd": 4912.86,
@@ -76,14 +76,14 @@
       "time": "10:15"
     },
     {
-      "usd": 1522.8,
-      "card": "2006 Pok\u00e9mon EX Crystal Guardians #55 Lotad (PSA 10 GEM MINT)",
-      "time": "10:08"
+      "usd": 2561.35,
+      "card": "2006 Pok\u00e9mon EX Crystal Guardians #68 Treecko - Reverse Foil (PSA 9 MINT)",
+      "time": "10:48"
     },
     {
-      "usd": 1242.0,
-      "card": "#49851758905863210915231222991788672709719029212437624179002378281461957143465",
-      "time": "08:53"
+      "usd": 1716.96,
+      "card": "2024 Pok\u00e9mon Twm EN-Twilight Masquerade #214 Greninja EX - Holo Special Illustration Rare (PSA 10 GEM MINT)",
+      "time": "10:47"
     }
   ]
 }
