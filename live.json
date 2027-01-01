@@ -1,9 +1,9 @@
 {
-  "updated": "2027-01-01 10:59",
-  "rips_last_hour": 3372,
-  "rips_last_24h": 7875,
-  "big_1k": 19,
-  "big_5k": 0,
+  "updated": "2027-01-01 11:09",
+  "rips_last_hour": 3253,
+  "rips_last_24h": 8371,
+  "big_1k": 21,
+  "big_5k": 1,
   "hourly_rips": [
     0,
     0,
@@ -26,9 +26,9 @@
     0,
     0,
     0,
-    1452,
-    3051,
-    3372
+    1923,
+    3195,
+    3253
   ],
   "hourly_usd": [
     0,
@@ -52,14 +52,19 @@
     0,
     0,
     0,
-    33362,
-    57801,
-    126078
+    42018,
+    67751,
+    121916
   ],
-  "buybacks_last_hour_usd": 126078,
-  "buybacks_last_24h_usd": 217242,
+  "buybacks_last_hour_usd": 121916,
+  "buybacks_last_24h_usd": 231686,
   "median_buyback_24h": 11.0,
   "top_24h": [
+    {
+      "usd": 5497.86,
+      "card": "2001 Pok\u00e9mon Neo Discovery #32 Umbreon - 1st Edition (PSA 10 GEM MINT)",
+      "time": "11:07"
+    },
     {
       "usd": 4912.86,
       "card": "#77166564181509353126241856807112934065315433519928887409519062821559544435165",
@@ -79,11 +84,6 @@
       "usd": 2561.35,
       "card": "2006 Pok\u00e9mon EX Crystal Guardians #68 Treecko - Reverse Foil (PSA 9 MINT)",
       "time": "10:48"
-    },
-    {
-      "usd": 2194.95,
-      "card": "2009 Pok\u00e9mon Rumble #10 Mew (PSA 9 MINT)",
-      "time": "10:51"
     }
   ]
 }
