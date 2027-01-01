@@ -1,9 +1,9 @@
 {
-  "updated": "2027-01-01 15:15",
-  "rips_last_hour": 5294,
-  "rips_last_24h": 26080,
-  "big_1k": 56,
-  "big_5k": 3,
+  "updated": "2027-01-01 15:26",
+  "rips_last_hour": 4930,
+  "rips_last_24h": 26889,
+  "big_1k": 60,
+  "big_5k": 5,
   "hourly_rips": [
     0,
     0,
@@ -22,13 +22,13 @@
     0,
     0,
     0,
-    2248,
-    3245,
-    3228,
-    3480,
-    4015,
-    4570,
-    5294
+    2755,
+    3289,
+    3163,
+    3619,
+    4137,
+    4996,
+    4930
   ],
   "hourly_usd": [
     0,
@@ -48,16 +48,16 @@
     0,
     0,
     0,
-    48116,
-    80692,
-    116432,
-    71552,
-    66661,
-    128000,
-    114004
+    58702,
+    87375,
+    108474,
+    74713,
+    76405,
+    128947,
+    119277
   ],
-  "buybacks_last_hour_usd": 114004,
-  "buybacks_last_24h_usd": 625457,
+  "buybacks_last_hour_usd": 119277,
+  "buybacks_last_24h_usd": 653894,
   "median_buyback_24h": 10.07,
   "top_24h": [
     {
@@ -76,14 +76,14 @@
       "time": "15:07"
     },
     {
-      "usd": 4912.86,
-      "card": "#77166564181509353126241856807112934065315433519928887409519062821559544435165",
-      "time": "10:27"
+      "usd": 5000.0,
+      "card": "1997 UD3 MJ3 #MJ3-3 Michael Jordan (PSA 10 GEM MINT)",
+      "time": "15:16"
     },
     {
-      "usd": 4576.77,
-      "card": "2005 Pok\u00e9mon EX Deoxys #102 Rayquaza EX - Holo (PSA 9 MINT)",
-      "time": "10:19"
+      "usd": 5000.0,
+      "card": "2019 Pok\u00e9mon Sun & Moon Team Up #14 Charizard - Holo Cracked Ice (PSA 10 GEM MINT)",
+      "time": "15:18"
     }
   ]
 }
