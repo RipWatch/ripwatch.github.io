@@ -1,8 +1,8 @@
 {
-  "updated": "2027-01-01 08:28",
-  "rips_last_hour": 16,
-  "rips_last_24h": 16,
-  "big_1k": 0,
+  "updated": "2027-01-01 08:38",
+  "rips_last_hour": 603,
+  "rips_last_24h": 603,
+  "big_1k": 1,
   "big_5k": 0,
   "hourly_rips": [
     0,
@@ -28,7 +28,7 @@
     0,
     0,
     0,
-    16
+    603
   ],
   "hourly_usd": [
     0,
@@ -54,36 +54,36 @@
     0,
     0,
     0,
-    264
+    10682
   ],
-  "buybacks_last_hour_usd": 264,
-  "buybacks_last_24h_usd": 264,
-  "median_buyback_24h": 7.11,
+  "buybacks_last_hour_usd": 10682,
+  "buybacks_last_24h_usd": 10682,
+  "median_buyback_24h": 10.58,
   "top_24h": [
     {
-      "usd": 50.0,
-      "card": "2020 Panini Prizm #334 Ceedee Lamb - Lazer Prizm (PSA 9 MINT)",
-      "time": "08:26"
+      "usd": 1008.1,
+      "card": "#61022003626528999116150661139700069347164865660499493238738593984340269359755",
+      "time": "08:29"
     },
     {
-      "usd": 44.5,
-      "card": "2025 Pok\u00e9mon Pfl EN-Phantasmal Flames #097 Dewgong - Illustration Rare (PSA 10 GEM MINT)",
-      "time": "08:26"
+      "usd": 581.2,
+      "card": "#93679644576629747623083284692045768817792136045750630591047470237760021529798",
+      "time": "08:38"
     },
     {
-      "usd": 37.9,
-      "card": "2021 Panini Prizm Premier League #203 Gabriel Martinelli - Orange Mojo Prizm (PSA 10 GEM MINT)",
-      "time": "08:26"
+      "usd": 308.03,
+      "card": "2018 Celestial Storm #97/168 Jirachi \u25c7 - Holo (CGC 9 MINT)",
+      "time": "08:27"
     },
     {
-      "usd": 28.59,
-      "card": "#110540184890498477580787558540438771063939564677006244152484883010444117838858",
-      "time": "08:26"
+      "usd": 148.05,
+      "card": "2003 Pok\u00e9mon Magma VS Aqua #009 Cradily EX - 1st Edition Holo (PSA 9 MINT)",
+      "time": "08:29"
     },
     {
-      "usd": 27.75,
-      "card": "#25088304985971070871978885670864499994343335635973933989236166569266797033309",
-      "time": "08:26"
+      "usd": 144.24,
+      "card": "2025 Pok\u00e9mon SV9-Battle Partners #126 Lillie's Clefairy EX - Holo Special Art Rare (PSA 10 GEM MINT)",
+      "time": "08:31"
     }
   ]
 }
